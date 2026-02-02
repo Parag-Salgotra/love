@@ -1,9 +1,5 @@
 {
-  "framework": "other",
   "buildCommand": "npm run vercel-build",
   "outputDirectory": "dist",
-  "cleanUrls": true,
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/$1" }
-  ]
+  "cleanUrls": true
 }
